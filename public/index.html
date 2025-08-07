@@ -1,0 +1,31 @@
+
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yahtzee – Multiplayer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js" integrity="sha384-i5C5f8M6uUPbKuLhM4Yf7Dp6fh0yqsQfF7QpHTEa1RIrLuNzRCSBvK4C2f2hS7W3" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="bg-neutral-950 text-neutral-100 font-[Inter]">
+  <div class="max-w-5xl mx-auto p-4 md:p-8">
+    <header class="flex items-center justify-between mb-6">
+      <h1 class="text-2xl md:text-3xl font-extrabold tracking-tight">Yahtzee <span class="text-neutral-400">/ multiplayer</span></h1>
+      <a href="https://yahtzee.fun" target="_blank" class="hidden"></a>
+    </header>
+
+    <main id="app"></main>
+
+    <footer class="mt-10 text-xs text-neutral-500 text-center">
+      Fără conturi. Creezi un cod de cameră, inviți prietenii și jucați. 🎲
+    </footer>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
